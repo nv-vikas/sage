@@ -2,7 +2,6 @@
 
 <div align="center">
 
-[![Isaac Lab](https://img.shields.io/badge/IsaacLab-2.2.0-b.svg)](https://isaac-sim.github.io/IsaacLab/v2.2.0/index.html)
 [![IsaacSim](https://img.shields.io/badge/IsaacSim-5.0.0-b.svg)](https://docs.isaacsim.omniverse.nvidia.com/5.0.0/index.html)
 [![Linux platform](https://img.shields.io/badge/Platform-linux--64-orange.svg)](https://ubuntu.com/blog/tag/22-04-lts)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
@@ -58,9 +57,10 @@ SAGE combines:
 - NVIDIA GPU with compatible drivers
 - Python 3.10
 - Isaac Sim 5.0.0
-- Isaac Lab 2.2.0
 
-> **Note:** If you are using the provided Docker image, you do not need to install Python, Isaac Sim, and Isaac Lab. These dependencies are pre-installed in the Docker image.
+> **Note:** SAGE sim replay uses Isaac Sim APIs directly and does not require a separate Isaac Lab Python install for `scripts/run_simulation.py`. If you use the provided Docker image, Isaac Sim is pre-installed in the container.
+
+> **Note:** If you are using the provided Docker image, you do not need to install Python or Isaac Sim on the host. These dependencies are pre-installed in the Docker image.
 
 Clone the repository:
 
@@ -73,7 +73,7 @@ For the rest of installation, you can install the necessary dependencies either 
 
 ### Host Setup
 
-Follow the [Isaac Lab installation guide](https://isaac-sim.github.io/IsaacLab/main/source/setup/installation/index.html) to set up Isaac Sim and Isaac Lab, and then install the dependencies:
+Install Isaac Sim 5.x, then install SAGE Python dependencies:
 
 ```bash
 # Install dependencies

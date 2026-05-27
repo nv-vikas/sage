@@ -53,7 +53,7 @@ def main():
 
     # Now import Isaac Sim modules after SimulationApp initialization
     import carb  # noqa: E402
-    import isaaclab.sim.schemas as schemas  # noqa: E402
+    from sage import articulation_root as schemas  # noqa: E402
     from isaacsim.core.api import World  # noqa: E402
     from isaacsim.core.prims import Articulation  # noqa: E402
     from isaacsim.core.utils.prims import create_prim  # noqa: E402
